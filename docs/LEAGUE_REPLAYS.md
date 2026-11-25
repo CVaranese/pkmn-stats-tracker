@@ -114,7 +114,10 @@ Quarterfinals (Challonge round 2), replays from the user:
   https://replay.pokemonshowdown.com/gen9nationaldex-2714679376 (Karm, 17 turns), game 2
   https://replay.pokemonshowdown.com/gen9nationaldex-2714684792 (Karm, 25 turns). Karm 2-0, in the bracket file and
   the picks store since 2026-11-16.
-- Jake vs Sneez (match G): Jake won on Challonge (2026-11-16); no replays or video given yet.
+- Jake (Nezergy) vs Eric (pee nation, "Sneez") (match G), added 2026-11-25, set "QF Jake-Eric": game 1
+  https://replay.pokemonshowdown.com/gen9nationaldex-2714705744 (Jake, 13 turns), game 2
+  https://replay.pokemonshowdown.com/gen9nationaldex-2714709140 (Jake, 16 turns). Jake 2-0, in the bracket file and
+  the picks store since 2026-11-16.
 - Joey (ElkGBigLarge) vs Sean (DEJIME) (match F), added 2026-11-19, set "QF Joey-Sean": game 1
   https://replay.pokemonshowdown.com/gen9nationaldex-2716294964 (Joey, 23 turns), game 2
   https://replay.pokemonshowdown.com/gen9nationaldex-2716299413 (Sean, 22 turns), game 3

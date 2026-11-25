@@ -2156,6 +2156,70 @@
    "turns": 28,
    "note": "Game 3",
    "set": "QF Joey-Sean"
+  },
+  {
+   "id": "gen9nationaldex-2714705744",
+   "league": "ppppp",
+   "week": "Quarterfinals",
+   "players": [
+    "nezergy",
+    "pee nation"
+   ],
+   "teams": [
+    [
+     "Iron Valiant",
+     "Zoroark-Hisui",
+     "Marowak-Alola",
+     "Donphan",
+     "Latias",
+     "Meowscarada"
+    ],
+    [
+     "Slowking-Galar",
+     "Charizard",
+     "Kartana",
+     "Gliscor",
+     "Ninetales-Alola",
+     "Arctovish"
+    ]
+   ],
+   "winner": "nezergy",
+   "date": "2026-11-15",
+   "turns": 13,
+   "note": "Game 1",
+   "set": "QF Jake-Eric"
+  },
+  {
+   "id": "gen9nationaldex-2714709140",
+   "league": "ppppp",
+   "week": "Quarterfinals",
+   "players": [
+    "nezergy",
+    "pee nation"
+   ],
+   "teams": [
+    [
+     "Iron Valiant",
+     "Zoroark-Hisui",
+     "Marowak-Alola",
+     "Donphan",
+     "Latias",
+     "Meowscarada"
+    ],
+    [
+     "Slowking-Galar",
+     "Charizard",
+     "Gliscor",
+     "Ninetales-Alola",
+     "Arctovish",
+     "Garganacl"
+    ]
+   ],
+   "winner": "nezergy",
+   "date": "2026-11-15",
+   "turns": 16,
+   "note": "Game 2",
+   "set": "QF Jake-Eric"
   }
  ]
 }
