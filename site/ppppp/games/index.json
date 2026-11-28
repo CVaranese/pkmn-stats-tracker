@@ -2220,6 +2220,70 @@
    "turns": 16,
    "note": "Game 2",
    "set": "QF Jake-Eric"
+  },
+  {
+   "id": "gen9nationaldex-2719102300",
+   "league": "ppppp",
+   "week": "Quarterfinals",
+   "players": [
+    "peterpikmon",
+    "Zololab"
+   ],
+   "teams": [
+    [
+     "Ogerpon-Wellspring",
+     "Samurott-Hisui",
+     "Excadrill",
+     "Altaria",
+     "Tyranitar",
+     "Aegislash"
+    ],
+    [
+     "Diancie",
+     "Lokix",
+     "Iron Treads",
+     "Pecharunt",
+     "Serperior",
+     "Dudunsparce"
+    ]
+   ],
+   "winner": "peterpikmon",
+   "date": "2026-11-22",
+   "turns": 33,
+   "note": "Game 1",
+   "set": "QF Peter-Zolo"
+  },
+  {
+   "id": "gen9nationaldex-2719108877",
+   "league": "ppppp",
+   "week": "Quarterfinals",
+   "players": [
+    "peterpikmon",
+    "Zololab"
+   ],
+   "teams": [
+    [
+     "Ogerpon-Wellspring",
+     "Samurott-Hisui",
+     "Excadrill",
+     "Altaria",
+     "Tyranitar",
+     "Aegislash"
+    ],
+    [
+     "Diancie",
+     "Lokix",
+     "Scrafty",
+     "Pecharunt",
+     "Serperior",
+     "Latios"
+    ]
+   ],
+   "winner": "peterpikmon",
+   "date": "2026-11-22",
+   "turns": 32,
+   "note": "Game 2",
+   "set": "QF Peter-Zolo"
   }
  ]
 }
