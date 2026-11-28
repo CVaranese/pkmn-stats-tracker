@@ -5,6 +5,7 @@
 - Pinecord: the first quarterfinal, Karm vs PotatoesAreYum (two games, Karm 2-0), from its replays, under Quarterfinals.
 - Pinecord: quarterfinal Joey vs Sean (three games, Sean 2-1), from its replays, under Quarterfinals.
 - Pinecord Pick'em: quarterfinal match F (Sean) from Challonge, in the bracket file and the picks store.
+- Pinecord Pick'em: quarterfinal match H (Peter) from Challonge, in the bracket file and the picks store.
 - Pinecord: quarterfinal Jake vs Eric (two games, Jake 2-0), from its replays, under Quarterfinals.
 
 ## 1.2.1 (2026-11-11)

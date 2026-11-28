@@ -123,6 +123,10 @@ Quarterfinals (Challonge round 2), replays from the user:
   https://replay.pokemonshowdown.com/gen9nationaldex-2716299413 (Sean, 22 turns), game 3
   https://replay.pokemonshowdown.com/gen9nationaldex-2716304517 (Sean, 28 turns). Sean 2-1, in the bracket file and
   the picks store since 2026-11-19.
+- Peter (PeterPikmon) vs Zolo (Zololab) (match H), added 2026-11-27, set "QF Peter-Zolo": game 1
+  https://replay.pokemonshowdown.com/gen9nationaldex-2719102300 (Peter, 33 turns), game 2
+  https://replay.pokemonshowdown.com/gen9nationaldex-2719108877 (Peter, 32 turns). Peter 2-0, in the bracket file and
+  the picks store since 2026-11-27.
 
 ## Super Champions League (site/scl/games/, done 2026-10-28)
 
