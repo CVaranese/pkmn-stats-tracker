@@ -85,8 +85,12 @@ function setsWithMissing(games, lost) {
   }
   return sets;
 }
-/** A set's game slots and score with its missing games (League.setSlots), for this league's best_of. */
-const setSlots = (s) => window.League.setSlots(s, LEAGUE.best_of || 0, playerKey);
+/** How many games a set is played to: the league's best_of, else, for a labelled playoff set, its playoff_best_of
+    (Pinecord's playoffs are best of three: a 2–0 gets a third row until "Show results", user 2026-12-02); 0: a plain
+    group of games. */
+const setBestOf = (s) => LEAGUE.best_of || (s.labelled && isPlayoffWeek(s.week) && LEAGUE.playoff_best_of) || 0;
+/** A set's game slots and score with its missing games (League.setSlots), for its best of. */
+const setSlots = (s) => window.League.setSlots(s, setBestOf(s), playerKey);
 /** Games grouped by week, the latest week first (weeks in the order they were added); a set of two or more games
     under its own line (score with "Show results", Set stats), its games in the order played. */
 function renderLibrary() {
@@ -94,12 +98,12 @@ function renderLibrary() {
   const pick = (g) => (!player || g.players.some((p) => TS.toID(p) === player)) && (!week || g.week === week) && inStage(g.week);
   const shown = library.filter(pick), lostShown = missing.filter(pick);
   $("lib-count").textContent = library.length ? `${shown.length} of ${library.length} games` : "";
-  let setCount = 0;   // a league that plays sets counts sets until "Show results": a game count would give a 2–0 away
+  // sets played to a best of are counted as sets until "Show results": a game count would give a 2–0 away
+  let setCount = 0, looseGames = 0;
   $("lib-empty").hidden = shown.length + lostShown.length > 0;
   $("lib-empty").textContent = library.length ? "No games match." : "No games saved yet.";
   // one table, a heading row per week, so the columns line up across weeks
   const weeks = [...new Set([...shown, ...lostShown].map((g) => g.week))].reverse();
-  const bestOf = LEAGUE.best_of || 0;
   const table = document.createElement("table");
   table.className = "lib-table";
   for (const w of weeks) {
@@ -110,12 +114,13 @@ function renderLibrary() {
     // missing games join their set; a set with none saved goes first, so it ends up last (latest set on top)
     const sets = setsWithMissing(shown.filter((g) => g.week === w), lostShown.filter((x) => x.week === w));
     for (const s of sets.reverse()) {
-      if (bestOf) {
+      if (setBestOf(s)) {
         const info = setSlots(s);
         setCount++;
         table.append(setRow(s, info), ...info.slots.map((sl) => (sl.game ? libraryRow(sl.game, sl.n) : slotRow(s, sl))));
         continue;
       }
+      looseGames += s.games.length;
       if (s.games.length === 1) { table.append(libraryRow(s.games[0])); continue; }
       table.append(setRow(s), ...s.games.map((g, i) => libraryRow(g, i + 1)));
     }
@@ -124,14 +129,17 @@ function renderLibrary() {
   wrap.className = "table-wrap";
   wrap.append(table);
   $("lib-list").replaceChildren(...(weeks.length ? [wrap] : []));
-  if (bestOf && !showResults && library.length) $("lib-count").textContent = `${setCount} set${setCount === 1 ? "" : "s"}`;
+  if (setCount && !showResults && library.length) {
+    const n = (k, word) => `${k} ${word}${k === 1 ? "" : "s"}`;
+    $("lib-count").textContent = [looseGames ? n(looseGames, "game") : "", n(setCount, "set")].filter(Boolean).join(", ");
+  }
 }
 /** A set's line above its games: who, how many games (with "Show results"; before that "best of 3", so a 2–0 doesn't
     show), the score with "Show results", and Set stats. info: setSlots, in a league that plays sets. */
 function setRow(s, info = null) {
   const tr = el("tr", "lib-set");
   const td = Object.assign(el("td", ""), { colSpan: 3 });
-  let count = info ? `best of ${LEAGUE.best_of}` : `${s.games.length} games`, result = "";
+  let count = info ? `best of ${setBestOf(s)}` : `${s.games.length} games`, result = "";
   if (showResults && info && info.unknownSet) count = "no replays saved";
   else if (showResults) {
     if (info) count = `${info.played} games`;
@@ -227,7 +235,8 @@ function libraryRow(g, n = 0) {
   actions.append(open("Watch", "Play the battle here, without the result", () => watchHere(g)),
     open("Stats", "Open in Main viewer (shows the result)", () => openGame(g.id)));
   // a short note keeps rows one height; the details (where the last KO came from...) go in its tooltip
-  const note = el("td", "muted", [n ? "Game " + n : "", g.note].filter(Boolean).join(" · "));
+  // a note that only says the game number ("Game 1", from add_game.py --note) isn't said twice
+  const note = el("td", "muted", [...new Set([n ? "Game " + n : "", g.note].filter(Boolean))].join(" · "));
   if (g.note_detail) note.title = g.note_detail;
   tr.append(cell, el("td", "num", results ? g.turns + " turns" : ""), note, actions);
   // the whole row opens the game, like Stats (its own buttons keep their action)

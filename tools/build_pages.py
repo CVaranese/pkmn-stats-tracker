@@ -73,6 +73,7 @@ def league_page(template, cfg, lg):
     page_info = {k: lg.get(k, "") for k in ("id", "name", "short", "tag", "format", "format_name")}
     page_info["brackets"] = lg.get("brackets", [])
     page_info["best_of"] = lg.get("best_of", 0)
+    page_info["playoff_best_of"] = lg.get("playoff_best_of", 0)
     page_info["set_points"] = lg.get("set_points")
     page_info["pickem"] = lg.get("pickem")
     page_info["bets"] = lg.get("bets")
