@@ -85,10 +85,9 @@ function setsWithMissing(games, lost) {
   }
   return sets;
 }
-/** How many games a set is played to: the league's best_of, else, for a labelled playoff set, its playoff_best_of
-    (Pinecord's playoffs are best of three: a 2–0 gets a third row until "Show results", user 2026-12-02); 0: a plain
+/** How many games a set is played to (League.setBestOf: best_of, or playoff_best_of for a playoff set); 0: a plain
     group of games. */
-const setBestOf = (s) => LEAGUE.best_of || (s.labelled && isPlayoffWeek(s.week) && LEAGUE.playoff_best_of) || 0;
+const setBestOf = (s) => window.League.setBestOf(s, LEAGUE);
 /** A set's game slots and score with its missing games (League.setSlots), for its best of. */
 const setSlots = (s) => window.League.setSlots(s, setBestOf(s), playerKey);
 /** Games grouped by week, the latest week first (weeks in the order they were added); a set of two or more games
