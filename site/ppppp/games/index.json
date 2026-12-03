@@ -2284,6 +2284,70 @@
    "turns": 32,
    "note": "Game 2",
    "set": "QF Peter-Zolo"
+  },
+  {
+   "id": "gen9nationaldex-2723127167",
+   "league": "ppppp",
+   "week": "Semifinals",
+   "players": [
+    "nezergy",
+    "peterpikmon"
+   ],
+   "teams": [
+    [
+     "Slither Wing",
+     "Zoroark-Hisui",
+     "Donphan",
+     "Latias",
+     "Iron Valiant",
+     "Corviknight"
+    ],
+    [
+     "Ribombee",
+     "Arcanine-Hisui",
+     "Fezandipiti",
+     "Aegislash",
+     "Samurott-Hisui",
+     "Ogerpon-Wellspring"
+    ]
+   ],
+   "winner": "peterpikmon",
+   "date": "2026-11-29",
+   "turns": 22,
+   "note": "",
+   "set": "SF Peter-Jake"
+  },
+  {
+   "id": "gen9nationaldex-2723134761",
+   "league": "ppppp",
+   "week": "Semifinals",
+   "players": [
+    "peterpikmon",
+    "nezergy"
+   ],
+   "teams": [
+    [
+     "Tyranitar",
+     "Excadrill",
+     "Dracozolt",
+     "Samurott-Hisui",
+     "Ogerpon-Wellspring",
+     "Altaria"
+    ],
+    [
+     "Slither Wing",
+     "Zoroark-Hisui",
+     "Donphan",
+     "Latias",
+     "Iron Valiant",
+     "Corviknight"
+    ]
+   ],
+   "winner": "peterpikmon",
+   "date": "2026-11-29",
+   "turns": 17,
+   "note": "",
+   "set": "SF Peter-Jake"
   }
  ]
 }
