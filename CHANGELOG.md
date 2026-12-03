@@ -7,6 +7,9 @@
 - Pinecord Pick'em: quarterfinal match F (Sean) from Challonge, in the bracket file and the picks store.
 - Pinecord Pick'em: quarterfinal match H (Peter) from Challonge, in the bracket file and the picks store.
 - Pinecord: quarterfinal Jake vs Eric (two games, Jake 2-0), from its replays, under Quarterfinals.
+- Pinecord: semifinal Peter vs Jake (two games, Peter 2-0), from its replays, under Semifinals.
+- Pinecord Pick'em: semifinal match J (Peter) from Challonge, in the bracket file and the picks store.
+- Games tab, spoiler-free (user 2026-12-02): a Pinecord playoff set shows three game rows until "Show results", so a 2-0 looks like a 2-1 (the unplayed game 3 says so only when opened); the set line says "best of 3" instead of the number of games, and the count says sets, not games. `playoff_best_of` in site/leagues.json (Pinecord: 3) sets it for a league without `best_of`.
 
 ## 1.2.1 (2026-11-11)
 - Kill rule (user 2026-11-11): a Pokémon that faints to its own side's Perish Song is a self-KO, nobody's kill; before, the last foe to have hit it got a passive kill and the HP it had left. One saved game changes: Playoffs R1 DEJIME vs weedinmyhonda game 1 (Azumarill 1 self-KO; Ferrothorn 1 kill fewer, 73% dealt instead of 116%). The other six review-page spots were confirmed as written.

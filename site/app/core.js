@@ -264,7 +264,7 @@ function openSet(ids, push = true) {
 /** The opened set's heading: who, the week, the score (missing games' winners counted), each game to open alone. */
 function setHead(s) {
   const lost = missing.filter((m) => m.week === s.week && pairKey(m.players) === pairKey(s.players));
-  const score = LEAGUE.best_of ? setSlots({ ...s, missing: lost }).score : s;
+  const score = setBestOf({ ...s, missing: lost }) ? setSlots({ ...s, missing: lost }).score : s;
   // each game opens alone from the game-by-game table (setGames), numbered as played
   const line = el("p", "game-line", `${s.week} · ${setScore(score)}`);
   const note = lost.length ? el("p", "hint", `${lost.length} game${lost.length > 1 ? "s" : ""} of this set had no ` +
@@ -286,7 +286,7 @@ function setGames(rs) {
   const box = $("set-games");
   if (!box || !shownSet) return;
   const s = shownSet;
-  const slots = LEAGUE.best_of ? setSlots(s).slots : s.games.map((g, i) => ({ n: i + 1, game: g }));
+  const slots = setBestOf(s) ? setSlots(s).slots : s.games.map((g, i) => ({ n: i + 1, game: g }));
   const side = (g, p) => rs.filter((r) => r.replay_id === g.id && playerKey(r.player) === playerKey(p));
   const mvp = (g, p) => (side(g, p).find((r) => r.mvp) || {}).pokemon || "–";
   const table = el("table");

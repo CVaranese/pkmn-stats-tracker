@@ -153,6 +153,15 @@
     const b = slots({ players: ["Fayz", "Leaf"], games: [g("x", "Leaf"), g("y", "Leaf")] });
     check("setSlots: a 2–0 has a third slot, not played", b.slots.map((sl) => sl.kind || "game").join() === "game,game,unplayed" &&
       b.score.winner === "Leaf" && b.played === 2, JSON.stringify(b.slots));
+    // Pinecord: no best_of, playoff_best_of 3; a labelled playoff set (or one with games with no replay) is a best of 3
+    const pin = { best_of: 0, playoff_best_of: 3 }, bo = (s, lg = pin) => window.League.setBestOf(s, lg);
+    const sf = window.League.sets([{ id: "p", week: "Semifinals", players: ["Peter", "Jake"], winner: "Peter", set: "SF" },
+      { id: "q", week: "Semifinals", players: ["Jake", "Peter"], winner: "Peter", set: "SF" }])[0];
+    check("setBestOf: a labelled playoff set is a best of 3 (three slots for a 2–0); regular weeks, unlabelled games and " +
+      "leagues without playoff_best_of aren't; best_of wins",
+      bo(sf) === 3 && slots(sf).slots.length === 3 && bo({ week: "Week 3", labelled: true }) === 0 &&
+      bo({ week: "Finals", labelled: false }) === 0 && bo({ week: "Finals", missing: [{}] }) === 3 &&
+      bo(sf, {}) === 0 && bo({ week: "Week 3" }, { best_of: 3 }) === 3, JSON.stringify(sf));
     const c = slots({ players: ["Dox", "Leaf"], games: [], missing: [{ game: null, winner: null }] });
     check("setSlots: a set with no replay and no game number: every slot missing, winners not known",
       c.unknownSet && c.slots.length === 3 && c.slots.every((sl) => sl.kind === "missing") && c.unknown === 3 && c.score.winner === "",

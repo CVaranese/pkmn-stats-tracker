@@ -130,6 +130,14 @@
     return [...by.values()];
   }
 
+  /** How many games a set is played to: the league's best_of, else, for a playoff set (labelled, or made of games
+      with no replay), its playoff_best_of (Pinecord's playoffs are best of three: a 2–0 gets a third row until "Show
+      results", user 2026-12-02); 0: a plain group of games. lg: the league's settings (site/leagues.json). */
+  function setBestOf(s, lg) {
+    const playoff = isPlayoffWeek(s.week) && (s.labelled || (s.missing || []).length > 0);
+    return lg.best_of || (playoff && lg.playoff_best_of) || 0;
+  }
+
   /** A set's game slots in a league that plays sets (bestOf): its saved games, its missing ones (s.missing, from
       index.json `missing`: {game (its number, or null), winner}) at their game number, and "not played" up to bestOf,
       so a 2–0 shows as many rows as a 2–1. Each slot: {n, game} (a saved game) or {n, kind: "missing" | "unplayed",
@@ -478,7 +486,7 @@
   }
 
   const League = { PCT_TO_HP, pct, sum, amount, moveDealt, seasonLuck, normalCdf, koPairs, seasonMoves, dealtKey, bestMove, spriteId, sets,
-    setSlots, setPoints, standings, spreadText, setText, monSets, best, comeback, awards, moreAwards, turnCells, isPlayoffWeek, tabName, navQuery, readNav,
+    setSlots, setBestOf, setPoints, standings, spreadText, setText, monSets, best, comeback, awards, moreAwards, turnCells, isPlayoffWeek, tabName, navQuery, readNav,
     pickemClean, pickemSlots, pickemScore, pickemRanks, countdown };
   if (typeof module !== "undefined" && module.exports) module.exports = League;
   else root.League = League;
