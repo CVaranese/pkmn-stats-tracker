@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+
+## 1.2.2 (2026-12-02)
 - Pinecord Pick'em: the first two quarterfinal results from Challonge (match E Karm, match G Jake), in the bracket file and the picks store.
 - Pinecord: the first quarterfinal, Karm vs PotatoesAreYum (two games, Karm 2-0), from its replays, under Quarterfinals.
 - Pinecord: quarterfinal Joey vs Sean (three games, Sean 2-1), from its replays, under Quarterfinals.
