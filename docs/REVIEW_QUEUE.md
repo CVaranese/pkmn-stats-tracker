@@ -2,8 +2,6 @@
 
 Things only a person can check. Remove an item once checked.
 
-- [ ] Spoiler-free playoff sets (1.2.2): Pinecord Games tab, Playoffs, results hidden. Every set says "best of 3" with three game rows; a 2-0's game 3 shows game 1's teams and says "There was no game 3" only when opened. Is that convincing enough, or does game 3 need to hide its teams? Is every Pinecord playoff round (the Final too) a best of 3?
-
 - [ ] Playoffs R1 from the stream videos (9 games, 2026-11-11). Games tab, Playoffs: press Watch on a game 2 or 3. Does the video start at that game, not at 0:00? (Not checkable here: the local site doesn't load YouTube.) The seven spots on the review page were answered 2026-11-11: all as written, and a Pokémon fainting to its own Perish Song is now a self-KO.
 
 - [ ] Gambling's new tickets (branch `bet-tickets`): on a real phone, do Over, the number and Under sit comfortably in one row, and is the lock stub easy to tap? In dark mode, are the near-black Over / Under outlines strong enough? With a keyboard and a screen reader (headless can't): the focus ring shows inside the stub, and the number reads as "Over / under 27.5".
