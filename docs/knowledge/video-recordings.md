@@ -246,6 +246,19 @@ screenshots), `tools/video/ocr_frames.ps1` (Windows OCR to JSONL), `tools/video/
   Pokémon), a switch line with no "!" losing the name's last letter ("Torkoa"), tooltip text over the log.
 - **Guess**: a "lost N%" smaller than the move's earlier hits on the same target means the target had only N% left
   and fainted (Cresselia, Zolo game 1: 29% then 20% and the win line; no faint line on screen).
+- **Tested** (2026-12-16, the Final, https://youtu.be/ml_rRnKXOUM, both games in one video): a windowed browser,
+  light theme, log at `--log-box 724,212,556,508`, message box `--scene-box 120,560,490,50`. The text is soft: OCR got
+  the turn structure but lost nearly every "lost N%" (83 unconverted lines). Faster than fixing it: read full-frame
+  crops by eye (2x, two log panels per picture, one frame per turn or two: 11 pictures for 25 turns, plus the message
+  box for the last three), write merged.txt whole, `--from-merged`. Check: each fainted Pokémon's losses and hazard
+  damage add up to 100%, and the last HP bar on screen (16%) against the log's (14%).
+- **Tested**: the address bar in such a stream shows the battle's id: try it on the replay site first, and compare it
+  with the replays already saved to see which game of the set they are.
+- **Tested** (2026-12-16): yt-dlp answered 403 without a JavaScript runtime; `uvx --with deno --from "yt-dlp[default]"
+  yt-dlp --js-runtimes "deno:<deno.exe>" -f 136` worked, with no sign-in (`python -c "import deno;
+  print(deno.find_deno_bin())"` in the same uvx gives the path).
+- `video_convert.py` has no rule for Stance Change ("Changed to Blade Forme!"): by hand,
+  `|-formechange|<mon>|Aegislash-Blade||[from] ability: Stance Change`, as in real logs.
 
 ## Known misreads in saved games (checked 2026-10-28)
 - **Tested** (consistency pass over all 45 saved games): kills + self-KOs = deaths in every game, winners and turns match

@@ -2446,6 +2446,39 @@
    "set": "SF Karm-Sean"
   },
   {
+   "id": "video-ml_rrnkxoum-g1",
+   "league": "ppppp",
+   "week": "Final",
+   "players": [
+    "peterpikmon",
+    "DEJIME"
+   ],
+   "teams": [
+    [
+     "Altaria",
+     "Samurott-Hisui",
+     "Ogerpon-Wellspring",
+     "Tyranitar",
+     "Aegislash",
+     "Excadrill"
+    ],
+    [
+     "Pelipper",
+     "Overqwil",
+     "Swampert",
+     "Tornadus-Therian",
+     "Archaludon",
+     "Basculegion-F"
+    ]
+   ],
+   "winner": "peterpikmon",
+   "date": "2026-12-13",
+   "turns": 28,
+   "note": "Stream video",
+   "set": "Final Peter-Sean",
+   "video": "https://youtu.be/ml_rRnKXOUM?t=0"
+  },
+  {
    "id": "gen9nationaldex-2728707049",
    "league": "ppppp",
    "week": "Final",
@@ -2476,17 +2509,6 @@
    "turns": 10,
    "note": "",
    "set": "Final Peter-Sean"
-  }
- ],
- "missing": [
-  {
-   "week": "Final",
-   "players": [
-    "peterpikmon",
-    "DEJIME"
-   ],
-   "game": 2,
-   "winner": "peterpikmon"
   }
  ]
 }
