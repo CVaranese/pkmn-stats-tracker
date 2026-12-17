@@ -2348,6 +2348,145 @@
    "turns": 17,
    "note": "",
    "set": "SF Peter-Jake"
+  },
+  {
+   "id": "gen9nationaldex-2723506022",
+   "league": "ppppp",
+   "week": "Semifinals",
+   "players": [
+    "DEJIME",
+    "chicken parm karm"
+   ],
+   "teams": [
+    [
+     "Pelipper",
+     "Munkidori",
+     "Swampert",
+     "Overqwil",
+     "Salamence",
+     "Pawmot"
+    ],
+    [
+     "Metagross",
+     "Terapagos",
+     "Greninja",
+     "Glimmora",
+     "Araquanid",
+     "Gholdengo"
+    ]
+   ],
+   "winner": "chicken parm karm",
+   "date": "2026-11-29",
+   "turns": 23,
+   "note": "",
+   "set": "SF Karm-Sean"
+  },
+  {
+   "id": "gen9nationaldex-2723518280",
+   "league": "ppppp",
+   "week": "Semifinals",
+   "players": [
+    "DEJIME",
+    "chicken parm karm"
+   ],
+   "teams": [
+    [
+     "Pelipper",
+     "Munkidori",
+     "Swampert",
+     "Overqwil",
+     "Salamence",
+     "Raging Bolt"
+    ],
+    [
+     "Terapagos",
+     "Deoxys-Defense",
+     "Greninja",
+     "Hydrapple",
+     "Primarina",
+     "Glimmora"
+    ]
+   ],
+   "winner": "DEJIME",
+   "date": "2026-11-29",
+   "turns": 27,
+   "note": "",
+   "set": "SF Karm-Sean"
+  },
+  {
+   "id": "gen9nationaldex-2723534930",
+   "league": "ppppp",
+   "week": "Semifinals",
+   "players": [
+    "DEJIME",
+    "chicken parm karm"
+   ],
+   "teams": [
+    [
+     "Pelipper",
+     "Munkidori",
+     "Swampert",
+     "Overqwil",
+     "Salamence",
+     "Pawmot"
+    ],
+    [
+     "Metagross",
+     "Terapagos",
+     "Greninja",
+     "Glimmora",
+     "Araquanid",
+     "Gholdengo"
+    ]
+   ],
+   "winner": "DEJIME",
+   "date": "2026-11-29",
+   "turns": 42,
+   "note": "",
+   "set": "SF Karm-Sean"
+  },
+  {
+   "id": "gen9nationaldex-2728707049",
+   "league": "ppppp",
+   "week": "Final",
+   "players": [
+    "peterpikmon",
+    "DEJIME"
+   ],
+   "teams": [
+    [
+     "Altaria",
+     "Latias",
+     "Fezandipiti",
+     "Ogerpon-Wellspring",
+     "Samurott-Hisui",
+     "Tyranitar"
+    ],
+    [
+     "Pelipper",
+     "Overqwil",
+     "Swampert",
+     "Tornadus-Therian",
+     "Archaludon",
+     "Scyther"
+    ]
+   ],
+   "winner": "peterpikmon",
+   "date": "2026-12-13",
+   "turns": 10,
+   "note": "",
+   "set": "Final Peter-Sean"
+  }
+ ],
+ "missing": [
+  {
+   "week": "Final",
+   "players": [
+    "peterpikmon",
+    "DEJIME"
+   ],
+   "game": 2,
+   "winner": "peterpikmon"
   }
  ]
 }

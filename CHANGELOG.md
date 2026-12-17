@@ -1,6 +1,10 @@
 # Changelog
 
 ## Unreleased
+- Pinecord: semifinal Karm vs Sean (three games, Sean 2-1), from its replays, under Semifinals.
+- Pinecord: the Final, Peter vs Sean (Peter 2-0), under Final: one game from its replay, the other marked as played with no replay saved.
+- Pinecord Pick'em: semifinal match I (Sean) and the Final, match K (Peter), from Challonge, in the bracket file and the picks store. Every match now has its winner.
+- Pinecord bets: running totals updated in the store. Crits, turns, statuses and procs stay open until it's known whether the Final's other replay turns up (without it they're void).
 
 ## 1.2.2 (2026-12-02)
 - Pinecord Pick'em: the first two quarterfinal results from Challonge (match E Karm, match G Jake), in the bracket file and the picks store.

@@ -128,6 +128,24 @@ Quarterfinals (Challonge round 2), replays from the user:
   https://replay.pokemonshowdown.com/gen9nationaldex-2719108877 (Peter, 32 turns). Peter 2-0, in the bracket file and
   the picks store since 2026-11-27.
 
+Semifinals (Challonge round 3):
+- Peter (PeterPikmon) vs Jake (Nezergy) (match J), set "SF Peter-Jake":
+  https://replay.pokemonshowdown.com/gen9nationaldex-2723127167 (Peter, 22 turns),
+  https://replay.pokemonshowdown.com/gen9nationaldex-2723134761 (Peter, 17 turns). Peter 2-0.
+- Karm vs Sean (DEJIME) (match I), added 2026-12-16, set "SF Karm-Sean": game 1
+  https://replay.pokemonshowdown.com/gen9nationaldex-2723506022 (Karm, 23 turns), game 2
+  https://replay.pokemonshowdown.com/gen9nationaldex-2723518280 (Sean, 27 turns), game 3
+  https://replay.pokemonshowdown.com/gen9nationaldex-2723534930 (Sean, 42 turns). Sean 2-1, as on Challonge. Games 1
+  and 3 from the user; game 2 found in Showdown's replay search (same players, uploaded between the other two).
+
+Final (Challonge round 4):
+- Peter (PeterPikmon) vs Sean (DEJIME) (match K), added 2026-12-16, set "Final Peter-Sean":
+  https://replay.pokemonshowdown.com/gen9nationaldex-2728707049 (Peter, 10 turns). Peter 2-0 on Challonge. The other
+  game has no public replay (searched 2026-12-16), so it's in index.json `missing` as game 2. That the saved one is game 1 is inferred from its opening
+  chat ("did u verify", "aight lets just go then"), not confirmed.
+- Not league games: five public Peter vs Sean replays of 2026-12-03 (2723245060, 2723251281, 2723258864, 2723262034,
+  2723269255). They're from before Sean's semifinal, with Peter playing Karm's Pokémon: practice (inferred, not asked).
+
 ## Super Champions League (site/scl/games/, done 2026-10-28)
 
 Every regular-season and playoff set with a replay is in (165 games). Weeks 1-8 from the league sheet's schedule;
